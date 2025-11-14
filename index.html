@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consistência 2.0 - Gerenciamento Soros</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Gerenciamento<span class="version">1.0</span></h1>
+        </header>
+
+        <section class="access-promo">
+            <h2><span class="alpha-class">AGATCHO TRADER</span></h2>
+            <p>FAÇA SEU GERENCIAMENTO DE ENTRADAS</p>
+        </section>
+
+        <section class="settings">
+            <div class="setting-item">
+                <label for="capitalTotal">Capital Total:</label>
+                <input type="number" id="capitalTotal" value="200.00" step="0.01">
+            </div>
+            <div class="setting-item">
+                <label for="metaDiaria">Meta Diária:</label>
+                <input type="number" id="metaDiaria" value="67.62" step="0.01">
+            </div>
+            <div class="setting-item">
+                <label for="stopLossDiario">Stop Loss Diário:</label>
+                <input type="number" id="stopLossDiario" value="40.00" step="0.01">
+            </div>
+            <div class="setting-item">
+                <label for="payoutCorretora">Payout (%):</label>
+                <input type="number" id="payoutCorretora" value="92" min="1" max="100">
+            </div>
+            <div class="setting-item">
+                <label for="chancesPorDia">Chances de Perda:</label>
+                <input type="number" id="chancesPorDia" value="2" min="1">
+            </div>
+            <button id="calcularBtn" class="primary-button">Calcular Gerenciamento</button>
+        </section>
+
+        <section class="operation-data">
+            <div class="data-row">
+                <div class="data-item">
+                    <span class="label">Resultado do Dia:</span>
+                    <span id="resultadoDia" class="value positive">$ 0.00</span>
+                </div>
+                <div class="data-item">
+                    <span class="label">Descrição:</span>
+                    <span id="descricaoOperacao" class="value">Aguardando Cálculo</span>
+                </div>
+            </div>
+            <div class="data-row">
+                <div class="data-item">
+                    <span class="label">Valor de Entrada:</span>
+                    <span id="valorDeEntrada" class="value">$ 0.00</span>
+                </div>
+                <div class="data-item">
+                    <span class="label">Lucro Esperado:</span>
+                    <span id="lucroEsperado" class="value">$ 0.00</span>
+                </div>
+            </div>
+            
+            <div class="action-buttons">
+                <button id="lossBtn" class="button-loss">Loss</button>
+                <button id="winBtn" class="button-win">Win</button>
+            </div>
+        </section>
+
+        <section class="history-log">
+            </section>
+
+        <footer class="footer"></footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

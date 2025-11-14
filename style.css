@@ -1,0 +1,333 @@
+/* Importação de fontes */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto+Mono:wght@400;700&display=swap');
+
+:root {
+    --bg-color: #121212; 
+    --card-bg: #1e1e1e; 
+    --text-color-light: #e0e0e0;
+    --text-color-dark: #a0a0a0;
+    --primary-green: #39FF14; /* Verde vibrante */
+    --accent-green: #00BF63; 
+    --win-color: #28a745; 
+    --loss-color: #dc3545; 
+    --border-color: #333333;
+    --input-bg: #2b2b2b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color-light);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px; 
+    background-color: var(--card-bg);
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    border: 1px solid var(--border-color);
+}
+
+/* Header */
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    font-family: 'Roboto Mono', monospace;
+    font-size: 2.2em;
+    color: var(--primary-green);
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.header .version {
+    font-size: 0.7em;
+    vertical-align: super;
+    color: var(--text-color-dark);
+}
+
+/* Access Promo */
+.access-promo {
+    background-color: #2a2a2a;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    border: 1px dashed var(--accent-green);
+}
+
+.access-promo p {
+    font-size: 0.9em;
+    color: var(--text-color-dark);
+    margin-bottom: 5px;
+}
+
+.access-promo h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.4em;
+    color: var(--text-color-light);
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.access-promo .alpha-class {
+    color: var(--accent-green);
+    font-weight: 700;
+}
+
+.call-to-action {
+    background-color: var(--primary-green);
+    color: var(--bg-color);
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 1em;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    box-shadow: 0 4px 15px rgba(57, 255, 20, 0.4);
+    text-transform: uppercase;
+}
+
+.call-to-action:hover {
+    background-color: #2eff00;
+    transform: translateY(-2px);
+}
+
+/* Settings Section */
+.settings {
+    background-color: var(--card-bg);
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.setting-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.setting-item label {
+    color: var(--text-color-dark);
+    font-size: 0.9em;
+    flex-basis: 50%;
+}
+
+.settings input[type="number"] {
+    background-color: var(--input-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 10px 12px;
+    color: var(--primary-green);
+    font-family: 'Roboto Mono', monospace;
+    font-size: 1em;
+    width: 45%; 
+    text-align: right;
+    -moz-appearance: textfield; 
+}
+
+/* Remove as setas de input number no Chrome/Safari */
+.settings input[type="number"]::-webkit-outer-spin-button,
+.settings input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+
+/* Primary Button */
+.primary-button {
+    background-color: var(--accent-green);
+    color: var(--bg-color);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 1em;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 15px;
+}
+
+.primary-button:hover {
+    background-color: #00d66c;
+}
+
+/* Operation Data Section */
+.operation-data {
+    background-color: var(--card-bg);
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.data-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.data-item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--input-bg);
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+.data-item .label {
+    font-size: 0.8em;
+    color: var(--text-color-dark);
+    margin-bottom: 5px;
+}
+
+.data-item .value {
+    font-family: 'Roboto Mono', monospace;
+    font-size: 1.1em;
+    color: var(--text-color-light);
+    font-weight: 700;
+}
+
+.data-item .value.positive {
+    color: var(--win-color); 
+}
+
+.data-item .value.negative {
+    color: var(--loss-color); 
+}
+
+/* CLASSE CRÍTICA PARA O ALERTA VISUAL NO JS */
+.data-item .value.negative-alert {
+    color: #ffc107; /* Amarelo/Laranja para alerta */
+}
+
+
+/* Action Buttons (Win/Loss) */
+.action-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.button-loss, .button-win {
+    flex: 1;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    text-transform: uppercase;
+    color: var(--text-color-light); 
+}
+
+.button-loss {
+    background-color: var(--loss-color);
+    box-shadow: 0 4px 15px rgba(220, 53, 69, 0.4);
+}
+
+.button-loss:hover {
+    background-color: #e64d5c;
+    transform: translateY(-2px);
+}
+
+.button-win {
+    background-color: var(--win-color);
+    box-shadow: 0 4px 15px rgba(40, 167, 69, 0.4);
+}
+
+.button-win:hover {
+    background-color: #38c156;
+    transform: translateY(-2px);
+}
+
+/* Responsividade Básica */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+        margin: 10px;
+    }
+    .header h1 {
+        font-size: 1.8em;
+    }
+    .setting-item, .data-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+    .settings input[type="number"] {
+        width: 100%;
+        text-align: left;
+    }
+}
+
+/* --- NOVO: Estilos para o Histórico de Operações (Log) --- */
+
+.history-log {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.log-entry {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 0.95em;
+    font-family: 'Roboto Mono', monospace;
+    transition: background-color 0.3s;
+}
+
+.log-entry .log-value {
+    font-weight: 700;
+}
+
+.log-entry.win-entry {
+    background-color: #2e4d3a; /* Verde escuro sutil para WIN */
+    border-left: 5px solid var(--win-color);
+}
+
+.log-entry.loss-entry {
+    background-color: #4d2e33; /* Vermelho escuro sutil para LOSS */
+    border-left: 5px solid var(--loss-color);
+}
+
+.log-entry.recuperacao-entry {
+    background-color: #2e4d3a; /* Se a recuperação for WIN, use verde */
+    border-left: 5px solid var(--accent-green); /* Verde diferente ou cor neutra */
+}
+
+.log-entry .payout {
+    font-size: 0.8em;
+    color: var(--text-color-dark);
+}
